@@ -3,7 +3,15 @@
 - **Tanggal:** Selasa, 15 Desember 2026, ba'da Isya
 - **Tempat:** Takmir Masjid Jami' Al-Hikmah, Perumda Deket Permai, Lamongan
 - **Bahan presentasi:** [Rapat-Bidang-Pendidikan-TPQ-Al-Hikmah-15-Des-2026.pptx](Rapat-Bidang-Pendidikan-TPQ-Al-Hikmah-15-Des-2026.pptx)
-- **Peserta:** _(belum dicatat)_
+- **Peserta (8 orang):**
+  1. KH Khoirul Anam
+  2. H. Tri Joko
+  3. H. Kholil
+  4. Ust. Kholil
+  5. Ustdzh. Uswatun
+  6. M Roziq Rizal
+  7. H. Ichwanudin
+  8. H. Daim
 - **Status:** hasil rapat sudah diisi (16 Des 2026); penanggung jawab belum ditentukan di rapat
 
 ## Ringkasan keputusan
@@ -11,7 +19,7 @@
 | # | Topik | Keputusan | Penanggung jawab | Tenggat |
 |---|---|---|---|---|
 | 1 | Diklat metode An-Nahdliyah | Dilaksanakan Januari 2027, diusahakan Sabtu–Minggu, di TPQ lantai 2, peserta seluruh asatidz dan anggota divisi. Biaya diklat mandiri ditanyakan dulu ke koordinator kecamatan Lamongan | Belum ditentukan | Januari 2027 |
-| 2 | Sistem TPQ & Madin baru | Digitalisasi berbasis web dan aplikasi Android (Play Store), empat role, di cloud server sementara milik pribadi Roziq; pengisian administratif oleh TU | Roziq (sistem) | Menunggu TU |
+| 2 | Sistem TPQ & Madin baru | Digitalisasi berbasis web dan aplikasi Android (Play Store), empat role, di cloud server sementara milik pribadi Rizal; pengisian administratif oleh TU | Rizal (sistem) | Menunggu TU |
 | 3 | Rekrutmen TU | Segera. Dua jalur: open recruitment dengan flyer, dan sowan KH Muhaimin | Belum ditentukan | Segera |
 | 4 | Jadwal piket bidang | Piket untuk tugas administratif dinilai kurang efektif; prioritasnya mencari TU dulu | - | - |
 | 5 | Program donatur | Dijalankan setelah sistem berjalan beberapa minggu/bulan | Belum ditentukan | Setelah sistem berjalan |
@@ -33,7 +41,7 @@
   - Asatidz: memasukkan perkembangan pembelajaran santri.
   - Wali santri: melihat perkembangan santri (anaknya).
   - TU dan pengurus: mengakses semuanya (super user).
-- Aplikasi memakai **cloud server**. Untuk sementara memakai server pribadi Roziq sampai petugas TU direkrut.
+- Aplikasi memakai **cloud server**. Untuk sementara memakai server pribadi Rizal sampai petugas TU direkrut.
 - **Pengisian administratif dilakukan oleh petugas TU.**
 
 ## 3. Rekrutmen TU
@@ -48,7 +56,7 @@ Rekrutmen TU dilakukan segera. Untuk sementara didalami dengan dua cara:
 1. Bisa mengaji.
 2. Bisa bersih-bersih dan melakukan tugas marbot, serta bisa berkomunikasi dengan Mas Kholil yang menjadi senior.
 3. Bisa menangani administrasi TU TPQ.
-4. Paham IT (opsional, karena nanti bisa dibimbing Roziq).
+4. Paham IT (opsional, karena nanti bisa dibimbing Rizal).
 
 ## 4. Jadwal piket bidang
 
