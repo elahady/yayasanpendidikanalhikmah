@@ -10,6 +10,8 @@ Repo kerja untuk mengelola program pendidikan TPQ/Madrasah Diniyah di bawah Yaya
 | [docs/pelatihan-an-nahdhiyah.md](docs/pelatihan-an-nahdhiyah.md) | Konsep & draft surat undangan pelatihan metode An-Nahdhiyah untuk ustadz/ustadzah TPQ |
 | [docs/proposal-donatur.md](docs/proposal-donatur.md) | Draft proposal penggalangan dana untuk donatur |
 | [docs/meeting/](docs/meeting/) | Hasil rapat dan bahan presentasinya, satu subfolder per rapat dengan nama `YYYY-MM-DD-ringkasan-topik`. Terbaru: [2026-12-15-tpq-dan-pendidikan](docs/meeting/2026-12-15-tpq-dan-pendidikan/hasil-meeting.md) |
+| [docs/rekrutmen-tu/](docs/rekrutmen-tu/) | Flyer open recruitment petugas TU (PNG untuk WhatsApp, PDF untuk cetak, HTML sumber) |
+| [docs/ziarah-waliyullah/](docs/ziarah-waliyullah/) | Buku panduan ziarah waliyullah (Peringatan Rajabiyah, 18–19 Des 2026): DOCX untuk diedit, PDF untuk dicetak, logo takmir, dan file asli |
 
 ## Status
 
