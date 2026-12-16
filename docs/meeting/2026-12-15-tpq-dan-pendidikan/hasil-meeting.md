@@ -3,78 +3,82 @@
 - **Tanggal:** Selasa, 15 Desember 2026, ba'da Isya
 - **Tempat:** Takmir Masjid Jami' Al-Hikmah, Perumda Deket Permai, Lamongan
 - **Bahan presentasi:** [Rapat-Bidang-Pendidikan-TPQ-Al-Hikmah-15-Des-2026.pptx](Rapat-Bidang-Pendidikan-TPQ-Al-Hikmah-15-Des-2026.pptx)
-- **Peserta:** _(isi)_
-- **Status:** hasil rapat belum diisi
+- **Peserta:** _(belum dicatat)_
+- **Status:** hasil rapat sudah diisi (16 Des 2026); penanggung jawab belum ditentukan di rapat
 
-## Rangkuman keputusan
+## Ringkasan keputusan
 
-Tabel ini mengikuti slide 14 pada bahan presentasi. Kolom "Keputusan" sampai "Tenggat" diisi dari hasil rapat.
-
-| # | Topik | Yang perlu diputuskan | Keputusan | Penanggung jawab | Tenggat |
-|---|---|---|---|---|---|
-| 1 | Diklat metode An-Nahdliyah | Waktu, tempat, peserta, penyelenggara | | | |
-| 2 | Sistem TPQ & Madin yang baru | Cara pakai dan data awal yang diisi | | | |
-| 3 | Jadwal piket bidang | Nama petugas per hari | | | |
-| 4 | Program donatur | Skema, penanggung jawab, audit | | | |
-| 5 | Kurikulum Madin & pengajar | Pengajar tiap tema, jadwal, izin | | | |
+| # | Topik | Keputusan | Penanggung jawab | Tenggat |
+|---|---|---|---|---|
+| 1 | Diklat metode An-Nahdliyah | Dilaksanakan Januari 2027, diusahakan Sabtu–Minggu, di TPQ lantai 2, peserta seluruh asatidz dan anggota divisi. Biaya diklat mandiri ditanyakan dulu ke koordinator kecamatan Lamongan | Belum ditentukan | Januari 2027 |
+| 2 | Sistem TPQ & Madin baru | Digitalisasi berbasis web dan aplikasi Android (Play Store), empat role, di cloud server sementara milik pribadi Roziq; pengisian administratif oleh TU | Roziq (sistem) | Menunggu TU |
+| 3 | Rekrutmen TU | Segera. Dua jalur: open recruitment dengan flyer, dan sowan KH Muhaimin | Belum ditentukan | Segera |
+| 4 | Jadwal piket bidang | Piket untuk tugas administratif dinilai kurang efektif; prioritasnya mencari TU dulu | - | - |
+| 5 | Program donatur | Dijalankan setelah sistem berjalan beberapa minggu/bulan | Belum ditentukan | Setelah sistem berjalan |
+| 6 | Kurikulum Madin & pengajar | Belum ada poin hasil rapat | - | - |
+| 7 | Pertemuan rutin | Divisi TPQ dan pendidikan bertemu tiap bulan untuk update progress dan evaluasi | Belum ditentukan | Bulanan |
 
 ## 1. Diklat metode An-Nahdliyah
 
-Hal yang diusulkan untuk diputuskan (slide 4):
-
-- **Waktu:** tanggal dan lama diklat; hindari bentrok dengan kegiatan TPQ dan acara masjid.
-- **Tempat:** di TPQ/masjid sendiri, atau berangkat ke lembaga penyelenggara.
-- **Peserta:** seluruh asatidz hadir penuh agar metode diterapkan seragam.
-- **Penyelenggara & biaya:** pelatih resmi An-Nahdliyah; perkiraan Rp 500 rb–1,5 jt per peserta (Kas TPQ).
-- **Sebelum diklat:** cetak silabus per jilid, buku panduan ustadz, dan format rapor.
-
-**Hasil rapat:** _(isi)_
+- Perihal biaya diklat mandiri ditanyakan ke **koordinator kecamatan Lamongan**.
+- **Waktu:** bulan Januari 2027, diusahakan hari Sabtu atau Minggu.
+- **Tempat:** TPQ lantai 2.
+- **Peserta:** seluruh asatidz yang ada sekarang (existing), proyeksi asatidz, dan semua anggota divisi pendidikan dan TPQ.
 
 ## 2. Sistem TPQ & Madin yang baru
 
-Bahan: web admin (Admin/TU) dan aplikasi Android (piket, ustadz, pengawas, wali), satu server dan satu database. Status per bahan presentasi: web dan Android selesai, berjalan di server uji coba, alamat HTTPS belum aktif (DNS), data ustadz dan santri asli belum diisi, password admin harus diganti, rilis Play Store belum.
+- Sistem berupa digitalisasi **berbasis web dan aplikasi mobile Android**; aplikasi Android akan diunggah ke Play Store.
+- **Role yang berwenang masuk aplikasi:** asatidz, pengurus, TU, dan wali santri.
+- Tiap role punya **tampilan berbeda** sesuai kebutuhannya:
+  - Asatidz: memasukkan perkembangan pembelajaran santri.
+  - Wali santri: melihat perkembangan santri (anaknya).
+  - TU dan pengurus: mengakses semuanya (super user).
+- Aplikasi memakai **cloud server**. Untuk sementara memakai server pribadi Roziq sampai petugas TU direkrut.
+- **Pengisian administratif dilakukan oleh petugas TU.**
 
-**Hasil rapat:** _(isi: cara pakai yang disepakati, siapa mengisi data awal)_
+## 3. Rekrutmen TU
 
-## 3. Jadwal piket bidang
+Rekrutmen TU dilakukan segera. Untuk sementara didalami dengan dua cara:
 
-Tugas piket: cek kehadiran ustadz hari itu tercatat di aplikasi; pastikan absensi santri dan progres terisi (dashboard); catat kendala dan laporkan ke koordinator bidang. Pengingat H-1 lewat grup WhatsApp.
+1. Open recruitment memakai flyer.
+2. Matur/sowan langsung ke KH Muhaimin, barangkali beliau punya pandangan santri yang sesuai kebutuhan TU.
 
-| Hari | Petugas piket |
-|---|---|
-| Senin | |
-| Selasa | |
-| Rabu | |
-| Kamis | |
-| Jumat | |
+**Requirement TU:**
 
-## 4. Program donatur
+1. Bisa mengaji.
+2. Bisa bersih-bersih dan melakukan tugas marbot, serta bisa berkomunikasi dengan Mas Kholil yang menjadi senior.
+3. Bisa menangani administrasi TU TPQ.
+4. Paham IT (opsional, karena nanti bisa dibimbing Roziq).
 
-Asumsi pada bahan: syahriyah 30 santri x Rp 50 rb; donatur tetap 4 orang x Rp 150 rb; potensi pemasukan Rp 2,1 jt per bulan; target 50% operasional tertutup dana mandiri di tahun pertama. Semua angka estimasi awal, bukan RAB final.
+## 4. Jadwal piket bidang
 
-Perlu diputuskan:
+Piket bidang pendidikan untuk tugas administratif dirasa **kurang efektif**. Prioritasnya adalah mencari TU terlebih dahulu. Jadwal piket per hari tidak disusun.
 
-- Penanggung jawab donatur dan bendahara
-- Audit pengeluaran 3–6 bulan terakhir: siapa, selesai kapan
-- Target jumlah donatur tetap
-- Syahriyah Rp 50 rb: mulai kapan dan cara pengumpulannya
+## 5. Program donatur
 
-**Hasil rapat:** _(isi)_
+Program donatur dijalankan setelah sistem benar-benar berjalan, setidaknya beberapa minggu atau bulan.
 
-## 5. Kurikulum Madin & pengajar
+## 6. Kurikulum Madin & pengajar
 
-Rintisan 11 santri, Senin–Jumat, satu jam per sesi (10 menit pembukaan, 35 menit inti, 15 menit penutup dan catat progres).
+Belum ada poin hasil rapat untuk topik ini. Bahannya ada di slide 11–13 pada bahan presentasi (rintisan 11 santri, soft launch Maret 2027).
 
-| Hari | Tema | Pengajar |
-|---|---|---|
-| Senin, Rabu, Jumat | Baca Qur'an & Tajwid | |
-| Selasa | Praktik Ibadah & Hafalan Doa | |
-| Kamis | Akhlak, Adab & Bahasa Arab | |
+## 7. Pertemuan rutin
 
-Langkah yang diusulkan: Des 2026–Feb 2027 Kartu Profil 11 santri, konfirmasi pengajar, finalisasi modul, urus izin Madin; Maret 2027 soft launch 1 kelas perdana.
+Divisi TPQ dan pendidikan mengadakan **pertemuan rutin setiap bulan** untuk update progress agar timeline proyek berjalan sesuai rencana, sekaligus evaluasi.
 
-**Hasil rapat:** _(isi)_
+## Tindak lanjut
 
-## Catatan lain / tindak lanjut
+- [ ] Tanyakan biaya diklat mandiri ke koordinator kecamatan Lamongan
+- [ ] Tetapkan tanggal diklat (Januari 2027, Sabtu/Minggu) dan umumkan ke peserta
+- [ ] Buat flyer open recruitment TU
+- [ ] Sowan ke KH Muhaimin soal calon TU
+- [ ] Tetapkan penanggung jawab rekrutmen TU, diklat, dan program donatur (belum ada nama di rapat)
+- [ ] Jadwalkan pertemuan rutin bulanan divisi TPQ dan pendidikan
+- [ ] Bahas topik kurikulum Madin dan pengajar di pertemuan berikutnya
 
-_(isi)_
+## Catatan untuk pengembangan sistem
+
+Dua hal dari hasil rapat yang perlu dicek terhadap sistem yang sekarang (lihat `api-contract.md` di repo `yayasanpendidikanalhikmah-web-app`):
+
+- Rapat menyebut pengurus dan TU sebagai super user. Di sistem sekarang Admin/TU bisa mengisi semua data, sedangkan Pengawas hanya melihat. Perlu dipastikan pengurus dipetakan ke role yang mana.
+- Rapat tidak memasukkan piket sebagai role. Di sistem sekarang ada role Piket (absensi ustadz); perlu diputuskan apakah absensi ustadz dicatat TU.
