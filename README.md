@@ -9,6 +9,7 @@ Repo kerja untuk mengelola program pendidikan TPQ/Madrasah Diniyah di bawah Yaya
 | [docs/kurikulum-madrasah-diniyah.md](docs/kurikulum-madrasah-diniyah.md) | Konsep kurikulum Madrasah Diniyah jenjang Ula (setara SD) & Wustho (setara SMP) |
 | [docs/pelatihan-an-nahdhiyah.md](docs/pelatihan-an-nahdhiyah.md) | Konsep & draft surat undangan pelatihan metode An-Nahdhiyah untuk ustadz/ustadzah TPQ |
 | [docs/proposal-donatur.md](docs/proposal-donatur.md) | Draft proposal penggalangan dana untuk donatur |
+| [docs/meeting/](docs/meeting/) | Hasil rapat dan bahan presentasinya, satu subfolder per rapat dengan nama `YYYY-MM-DD-ringkasan-topik`. Terbaru: [2026-12-15-tpq-dan-pendidikan](docs/meeting/2026-12-15-tpq-dan-pendidikan/hasil-meeting.md) |
 
 ## Status
 
